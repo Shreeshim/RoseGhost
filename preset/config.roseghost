@@ -1,0 +1,12 @@
+window-padding-y = 0,200
+font-size = 12
+background = 1B1B1B
+foreground = FFFFFF
+gtk-titlebar = true
+keybind = ctrl+t=new_tab
+keybind = ctrl+w=close_tab:this
+keybind = ctrl+d=new_split:right
+keybind = performable:ctrl+c=copy_to_clipboard:mixed
+keybind = ctrl+v=paste_from_clipboard
+keybind = ctrl+a=select_all
+gtk-custom-css = active-tab.css

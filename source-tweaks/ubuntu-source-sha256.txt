@@ -1,0 +1,4 @@
+03ec2015866a1819a025ef5ab5086121f6898b918f46f552fe5b5e0e52baa8f5  ghostty_1.3.0~us1-0ubuntu1.2.dsc
+4c00c361c129090de7c70f2277abbc4cb7481ee9d235600d95d5ca29874024f6  ghostty_1.3.0~us1.orig-zig-vendor.tar.gz
+3d05cbdb712ec19ecdc720a2757a09ebf79aaa8d90ae2ae5c0ddd5536ef31be6  ghostty_1.3.0~us1.orig.tar.gz
+68572c51cd7caf35f2a0c5229e49c12f5dc0cae9960e1391f9778263f45fabcc  ghostty_1.3.0~us1-0ubuntu1.2.debian.tar.xz

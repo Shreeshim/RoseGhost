@@ -1,0 +1,14 @@
+tabbar tabbox tab:selected {
+  background-color: #FF5A00;
+  color: #FFFFFF;
+}
+
+tabbar tabbox tab:selected label {
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+tabbar tabbox tab:selected button,
+tabbar tabbox tab:selected button image {
+  color: #FFFFFF;
+}
