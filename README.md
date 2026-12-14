@@ -12,7 +12,7 @@ Download the `.deb` and `SHA256SUMS` from the [Ubuntu preview release](https://g
 
 ```sh
 sha256sum -c SHA256SUMS &&
-  sudo apt install './roseghost_1.3.0~us1-0ubuntu1.2+roseghost2_amd64.deb'
+  sudo apt install './roseghost_1.3.0.us1-0ubuntu1.2+roseghost2_amd64.deb'
 ```
 
 Launch **RoseGhost** from the application menu or run `roseghost`.
